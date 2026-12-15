@@ -1,0 +1,10 @@
+*.log
+.env
+.DS_Store
+*.swp
+*.swo
+*.swn
+node_modules/
+.terraform/
+*.tfstate
+*.tfstate.*
