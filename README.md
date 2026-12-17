@@ -1,4 +1,4 @@
-# Elevate Labs DevOps Internship - Task 4: Version-Controlled DevOps Project with Git
+# Elevate Labs - Task 4: Version-Controlled DevOps Project with Git
 
 A DevOps project demonstrating Git and GitHub best practices, including branching (`main`, `dev`, `feature/*`), Pull Requests, `.gitignore`, release tagging, and Markdown documentation.
 
